@@ -16,13 +16,18 @@ Module provides all flexibility to add and configure share link, change display 
 
 ## Available style for social share links disply
 Default 
-Plain white buttons available by defualt
+Plain white buttons available by default
+
 ![social_ex-default](https://user-images.githubusercontent.com/39402077/44447704-e2bb8e80-a5e0-11e8-9ddd-e5f032d8b895.png)
 
+
 Black ( Css class: social_ex-black)
+
 ![social_ex-black](https://user-images.githubusercontent.com/39402077/44447714-ea7b3300-a5e0-11e8-82cd-d9c21d636900.png)
 
+
 Round ( Css class: social_ex-round)
+
 ![social_ex-round](https://user-images.githubusercontent.com/39402077/44447720-f109aa80-a5e0-11e8-81ce-18f2c6623573.png)
 
 
